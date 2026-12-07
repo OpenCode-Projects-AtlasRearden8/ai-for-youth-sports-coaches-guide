@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI for Volunteer Youth-Sports Coaches | AI for Youth-Sports Coaches</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header no-print">
+  <a class="brand" href="index.html">AI for Youth-Sports Coaches</a>
+  <nav aria-label="Main navigation">
+    <a href="index.html">Home</a>
+    <a href="docs/index.html">Start here</a>
+    <a href="docs/01-ai-drill-planning.html">Drill planning</a>
+    <a href="docs/02-parent-messages-and-roster.html">Parent messages</a>
+    <a href="docs/03-injury-aware-language.html">Injury language</a>
+    <a href="docs/04-verifying-league-rules.html">Rules</a>
+    <a href="templates/practice-cards.html">Practice cards</a>
+    <a href="templates/safety-checklist.html">Safety checklist</a>
+  </nav>
+</header>
+<main>
+<h1>AI for Volunteer Youth-Sports Coaches</h1>
+<p>A warm, plain-English manual for the parent or relative who volunteered to coach and now has to plan a practice, email fourteen families, and learn the league rules late at night.</p>
+<p>This is not a coaching certification course and it is not medical advice. It is a practical starter kit for using AI as a brainstorming and drafting assistant while keeping the league handbook, the referee, and medical professionals as the real authorities.</p>
+<p>Created by <strong>Asdale Dynamics, LLC</strong>.</p>
+<h2>What is inside</h2>
+<ul>
+<li><strong>Four core guides</strong> covering AI-assisted drill planning, parent messages and roster privacy, injury-aware language, and verifying league rules against official handbooks.</li>
+<li><strong>Printable practice cards</strong> for soccer, basketball, baseball, and a blank format.</li>
+<li><strong>Ten parent-email templates</strong> for welcome notes, weather changes, volunteer asks, injury check-ins, and more.</li>
+<li><strong>A one-page no-overclaim safety checklist</strong> for before practice, during practice, and after an incident.</li>
+<li><strong>A static HTML site</strong> built from the Markdown guides, with print-friendly pages.</li>
+</ul>
+<h2>Usage</h2>
+<p>You need Node.js 20 or newer for the build and tests, and Python 3 only if you want to serve the site locally. Everything runs offline. There are no API keys, accounts, or network calls.</p>
+<pre><code class="language-bash"># 1. Run the automated checks
+npm test
+
+# 2. Build the static site into site/
+npm run build
+
+# 3. Serve the site locally, then open http://localhost:8000
+python3 -m http.server 8000 --directory site</code></pre>
+<p>You can also read the Markdown directly, starting with <a href="docs/index.html">docs/index.md</a>.</p>
+<p>To print the practice cards, build the site and open <code>http://localhost:8000/templates/practice-cards.html</code>, then use your browser's print command. The page hides navigation and footer when printed.</p>
+<h2>Start here</h2>
+<ul>
+<li><a href="docs/index.html">Start here: AI for Volunteer Youth-Sports Coaches</a></li>
+<li><a href="docs/01-ai-drill-planning.html">AI-assisted drill planning</a></li>
+<li><a href="docs/02-parent-messages-and-roster.html">Roster and parent messages</a></li>
+<li><a href="docs/03-injury-aware-language.html">Injury-aware language</a></li>
+<li><a href="docs/04-verifying-league-rules.html">Verifying league rules with official handbooks</a></li>
+<li><a href="docs/05-safety-checklist.html">How to use the no-overclaim safety checklist</a></li>
+<li><a href="docs/06-printable-practice-cards.html">Printable practice cards guide</a></li>
+</ul>
+<h2>Printable tools</h2>
+<ul>
+<li><a href="templates/practice-cards.html">Printable practice cards</a></li>
+<li><a href="templates/parent-emails.html">Parent-email templates</a></li>
+<li><a href="templates/safety-checklist.html">No-overclaim safety checklist</a></li>
+</ul>
+<h2>Who this is for</h2>
+<p>Volunteer youth-sports coaches in rec soccer, basketball, baseball, flag football, and similar sports. You may be a parent, an aunt, a former player, or someone who simply said yes. You do not need to be technical or a coaching expert. You need a phone or laptop, a browser, and about twenty minutes.</p>
+<h2>Safety and scope</h2>
+<p>This project is educational. It does not provide medical advice, diagnosis, treatment, legal advice, or a substitute for league training. Injury-related content teaches calm, factual communication and handoff to medical professionals. Rule-related content teaches a verification workflow; the official league handbook and league officials are the authority.</p>
+<p>Never paste a child's name, medical details, contact information, or a private roster into an AI tool. The guides explain safer alternatives.</p>
+<h2>Project layout</h2>
+<pre><code class="language-text">docs/         Markdown guides (the manual)
+templates/    Printable cards, parent emails, safety checklist
+site/         Generated static HTML site (built by tools/build-site.mjs)
+tools/        Offline static-site builder
+tests/        Offline Node.js tests for links, content, and required files</code></pre>
+<h2>Verification</h2>
+<p><code>npm test</code> runs offline checks for:</p>
+<ul>
+<li>Required files and the exact MIT copyright line.</li>
+<li>Working local links in every Markdown file and generated HTML page.</li>
+<li>Word counts for the four core guides.</li>
+<li>Absence of unfinished markers or filler text.</li>
+<li>Generated site pages for every guide and template.</li>
+</ul>
+<p>The test suite uses only Node.js built-in modules.</p>
+<h2>License</h2>
+<p>MIT License. See <a href="LICENSE">LICENSE</a>.</p>
+<p>Copyright (c) 2026 Asdale Dynamics, LLC.</p>
+<button class="print-btn no-print" type="button" onclick="window.print()">Print this page</button>
+</main>
+<footer class="no-print">
+  <p>An educational manual by Asdale Dynamics, LLC. This is not medical advice. Always follow your league's handbook and emergency plan.</p>
+  <p><a href="LICENSE">MIT License</a> | Copyright (c) 2026 Asdale Dynamics, LLC</p>
+</footer>
+</body>
+</html>

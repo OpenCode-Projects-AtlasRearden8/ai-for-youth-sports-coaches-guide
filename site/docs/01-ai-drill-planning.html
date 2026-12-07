@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI-Assisted Drill Planning for Volunteer Coaches | AI for Youth-Sports Coaches</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="site-header no-print">
+  <a class="brand" href="../index.html">AI for Youth-Sports Coaches</a>
+  <nav aria-label="Main navigation">
+    <a href="../index.html">Home</a>
+    <a href="../docs/index.html">Start here</a>
+    <a href="../docs/01-ai-drill-planning.html">Drill planning</a>
+    <a href="../docs/02-parent-messages-and-roster.html">Parent messages</a>
+    <a href="../docs/03-injury-aware-language.html">Injury language</a>
+    <a href="../docs/04-verifying-league-rules.html">Rules</a>
+    <a href="../templates/practice-cards.html">Practice cards</a>
+    <a href="../templates/safety-checklist.html">Safety checklist</a>
+  </nav>
+</header>
+<main>
+<h1>AI-Assisted Drill Planning for Volunteer Coaches</h1>
+<p>You have forty-five minutes before practice, a roster of twelve nine-year-olds, one goal, a bag of cones, and a vague memory of how practice worked when you were a kid. This guide is about using an AI tool to get from that blank page to a practice plan you can actually run, without letting the tool make decisions that belong to you.</p>
+<p>The promise is modest. AI is good at generating options, organizing time blocks, and turning your notes into a clean list. It is not good at knowing your players, your league, your field, or what happened at school today. You will supply the judgment. The tool will supply the first draft.</p>
+<h2>What a good volunteer practice looks like</h2>
+<p>Before we talk about prompts, it helps to agree on what we are aiming for. A good youth practice is not a professional training session scaled down. It is a sequence of short, safe, engaging activities that give every kid a ball or a turn, a reason to move, and a clear finish.</p>
+<p>Most volunteer practices fit into five blocks:</p>
+<ol>
+<li><strong>Arrival and welcome (3-5 minutes).</strong> Kids trickle in. You take attendance, check water and equipment, and set the tone. This is not dead time; it is where you notice who looks tired, who is upset, and who forgot a shoe.</li>
+<li><strong>Warm-up (8-12 minutes).</strong> Movement that raises heart rate and prepares the body for the session. For younger kids, make it a game. For older kids, make it progressive.</li>
+<li><strong>Skill or concept (10-20 minutes).</strong> One main idea, not five. A skill block should have many repetitions and short explanations.</li>
+<li><strong>Small-sided game or applied activity (10-20 minutes).</strong> The kids use the skill in a game-like situation. Smaller teams mean more touches and more decisions.</li>
+<li><strong>Cool-down and close (3-5 minutes).</strong> Slow movement, a short stretch if age-appropriate, a quick recap, and a clear announcement about the next practice.</li>
+</ol>
+<p>The exact minutes shift with age, sport, and attention span. A 45-minute practice for six-year-olds should feel like play with a purpose. A 90-minute practice for twelve-year-olds can include more technical work and a longer game. The structure stays similar; the dosage changes.</p>
+<p>A few principles matter more than any drill:</p>
+<ul>
+<li><strong>Keep lines short.</strong> If eight kids are waiting while two kick, redesign the activity.</li>
+<li><strong>One voice at a time.</strong> Explain briefly, demonstrate once, then let them try. Long speeches lose the group.</li>
+<li><strong>Water is not a reward.</strong> Build breaks in, especially in heat.</li>
+<li><strong>Safety beats cleverness.</strong> A simple activity that everyone can do safely is better than a clever one that creates collisions.</li>
+<li><strong>End on a good note.</strong> The last five minutes shape what kids remember.</li>
+</ul>
+<h2>What to tell the AI before you ask for a plan</h2>
+<p>The quality of the first draft depends on the facts you provide. A prompt like &quot;make me a soccer practice&quot; will produce generic filler. A prompt with constraints produces something you can use.</p>
+<p>Write down these facts first. You can keep them in a note on your phone so you are not retyping them every week.</p>
+<ul>
+<li><strong>Sport and age group.</strong> &quot;U10 soccer&quot; is more useful than &quot;youth soccer.&quot;</li>
+<li><strong>Number of players.</strong> Twelve players is different from six. Include expected range if you are unsure.</li>
+<li><strong>Practice length.</strong> Forty-five minutes, sixty minutes, ninety minutes.</li>
+<li><strong>Space.</strong> Full field, half field, gym half-court, driveway, park strip.</li>
+<li><strong>Equipment.</strong> Cones, one goal, pinnies, balls, hoops, bats, tees, bases. Be honest about what you have.</li>
+<li><strong>Experience level.</strong> First season, mixed, advanced, or &quot;mostly beginners.&quot;</li>
+<li><strong>Goal for the session.</strong> One skill or concept: dribbling under pressure, passing, defensive stance, base running, shooting form.</li>
+<li><strong>Constraints.</strong> No heading, no contact, no conditioning laps, limited space, shared gym, noise restrictions.</li>
+<li><strong>Injuries or accommodations.</strong> Do not paste medical details. Say &quot;one player needs a low-impact option&quot; or &quot;two players are returning from minor injuries; avoid contact drills.&quot; You do not need names.</li>
+<li><strong>League rule notes.</strong> If you already know a rule that affects the plan, include it. If you do not, plan to check the handbook afterward using <a href="04-verifying-league-rules.html">Verifying League Rules</a>.</li>
+</ul>
+<p>Here is a filled-in example:</p>
+<blockquote>
+<p>Sport: soccer. Age group: U10. Players: 12, mixed experience, mostly second season. Time: 60 minutes. Space: half field with one goal. Equipment: 12 balls, 20 cones, 6 pinnies, one goal. Goal: dribbling under light pressure and keeping the ball close. Constraints: no heading, no contact drills, include two water breaks. One player needs a low-impact option. Do not include laps.</p>
+</blockquote>
+<p>That is enough for a useful draft. Notice what is missing: names, medical diagnoses, addresses, and anything that identifies a child. Keep it that way.</p>
+<h2>A reusable prompt you can copy</h2>
+<p>You can paste this into most general AI chat tools. It asks for a plan in a format you can edit.</p>
+<blockquote>
+<p>You are helping a volunteer youth coach plan a safe, simple practice. Do not give medical advice. Do not invent league rules. If a rule matters, say that the coach must check the league handbook.</p>
+<p></p>
+<p>Here are the facts:</p>
+<p>- Sport and age group:</p>
+<p>- Players and experience:</p>
+<p>- Practice length:</p>
+<p>- Space:</p>
+<p>- Equipment:</p>
+<p>- Main goal for the session:</p>
+<p>- Constraints or accommodations:</p>
+<p></p>
+<p>Please produce:</p>
+<p>1. A time-blocked practice plan with arrival, warm-up, main skill, small-sided game, and cool-down.</p>
+<p>2. For each block, one or two sentences explaining what the coach should say or do.</p>
+<p>3. A list of equipment needed.</p>
+<p>4. Two ways to make the main skill easier and two ways to make it harder.</p>
+<p>5. Three safety notes specific to this plan.</p>
+<p>6. Three questions the coach should verify in the league handbook before running this practice.</p>
+<p></p>
+<p>Keep the language plain. Avoid jargon. Keep lines short. Do not include any drill that requires contact, heading, or extra equipment not listed.</p>
+</blockquote>
+<p>The last two requests are the important ones. Asking the tool for verification questions flips it from &quot;authority&quot; to &quot;assistant.&quot; You are not asking it to tell you the rule. You are asking it to help you build a checklist.</p>
+<h2>Worked example: U10 soccer, 60 minutes</h2>
+<p>Here is a sample first draft, generated from the facts above, then edited by a coach. Read it as a before-and-after, not as a prescription.</p>
+<p><strong>First draft from the AI:</strong></p>
+<ul>
+<li>0-5: Welcome and attendance.</li>
+<li>5-15: Dynamic warm-up: jog, side shuffles, high knees, lunges.</li>
+<li>15-30: Dribbling gates. Set up cones as gates. Players dribble through as many gates as possible in one minute. Repeat three times.</li>
+<li>30-40: 1v1 to goal. Pair players. One attacks, one defends. Switch after each turn.</li>
+<li>40-55: Small-sided game, 4v4 with two goals.</li>
+<li>55-60: Cool-down and team talk.</li>
+</ul>
+<p><strong>Coach's edit:</strong></p>
+<ul>
+<li>0-5: Welcome, attendance, water check. Ask the group for one word about their day. Keep it quick.</li>
+<li>5-13: Warm-up game: &quot;traffic lights.&quot; Players dribble in a grid. Red means stop with the sole of the foot, yellow means toe taps, green means go. Add a &quot;roundabout&quot; cone for turning. This gets touches and laughs.</li>
+<li>13-28: Dribbling gates, but in two rounds of 90 seconds, not three rounds of one minute. Keep the same gates. Ask players to count how many gates they pass through. Pair players with similar speed for the second round.</li>
+<li>28-38: 1v1 to goal, but start with walking defenders and progress to jogging. Limit to six pairs, two waves. The other six play &quot;keep away&quot; in a small square. This keeps everyone active and reduces waiting.</li>
+<li>38-53: 4v4 small-sided game with two cone goals if a second goal is available; otherwise one goal and a &quot;score by stopping the ball on the end line&quot; rule. Two-minute shifts, water at the midpoint.</li>
+<li>53-60: Cool-down: slow dribble, deep breaths, one thing they did well, one thing to try next time. Announce next practice and bring water.</li>
+</ul>
+<p><strong>Why the edit matters:</strong></p>
+<ul>
+<li>The warm-up became a game, which fits the age group better than a line of lunges.</li>
+<li>The dribbling block got shorter and more repeatable. Three one-minute rounds sounds fine until you watch kids stand in line.</li>
+<li>The 1v1 block was split into two waves so nobody stands for ten minutes.</li>
+<li>The game rule was adjusted to the equipment actually available.</li>
+<li>The cool-down includes a concrete close, not a vague &quot;team talk.&quot;</li>
+</ul>
+<p>This is the core skill of AI-assisted planning: let the tool produce structure, then apply your knowledge of kids, space, and time. The tool does not know that your group gets silly when they wait. You do.</p>
+<h2>Worked example: 8-9 year-old basketball, 45 minutes, half court</h2>
+<p>Facts: ten players, mixed experience, one hoop, six balls, cones, 45 minutes, goal is passing and moving without the ball, no full-court press, shared gym with a noise limit.</p>
+<p>A useful prompt adds the gym constraint:</p>
+<blockquote>
+<p>Please plan a 45-minute basketball practice for 8-9 year-olds on a half court with one hoop and six balls. Ten players. Focus on passing and moving after the pass. No full-court press. Keep noise moderate because the gym is shared. Include a water break. Avoid lines longer than three players.</p>
+</blockquote>
+<p>A workable plan:</p>
+<ul>
+<li><strong>0-4: Welcome and free dribble.</strong> Each player with a ball if possible; others share. Set the boundary.</li>
+<li><strong>4-12: Warm-up game: &quot;pass and move tag.&quot;</strong> Three taggers, everyone else dribbles. When tagged, the player must make a chest pass to a teammate and then move to a new spot. This teaches passing under light pressure.</li>
+<li><strong>12-24: Passing stations in two groups.</strong> Station A: partner chest passes, ten reps, then switch. Station B: pass and cut to a cone, receive, repeat. Rotate after six minutes. Keep groups of five.</li>
+<li><strong>24-34: 3v3 half-court game with a &quot;one pass before shooting&quot; rule.</strong> Two games if you have ten players and can use side hoops; otherwise one game with rotating teams every three minutes.</li>
+<li><strong>34-40: Water break and quick teaching moment.</strong> Ask one question: &quot;Where should you go after you pass?&quot; Let two players answer.</li>
+<li><strong>40-45: Close.</strong> One thing they did well, one thing to try next time. Put balls away.</li>
+</ul>
+<p>Safety notes: check the floor for wet spots, set boundaries away from the wall, no hanging on the rim, and remind players to call &quot;ball&quot; when passing into traffic. Rule questions to verify: age-group rules on defense, game length, and whether a smaller ball is required.</p>
+<h2>Worked example: baseball hitting rotation, 60 minutes, 12 players</h2>
+<p>Baseball and softball practices often fail because twelve kids wait for one bat. The AI can help you design stations, but you must count reps.</p>
+<p>Facts: twelve players, ages 9-10, one batting tee, two nets, four bats, helmets, open field space, goal is consistent contact and base running.</p>
+<p>A station plan:</p>
+<ul>
+<li><strong>0-8: Warm-up and throwing progression.</strong> Partner throwing, short distance, then longer. Coaches check grip and footwork.</li>
+<li><strong>8-38: Three stations, twelve minutes each, four players per station.</strong></li>
+<li><strong>Tee station:</strong> ten swings, focus on balance and hitting through the ball. Coach gives one cue.</li>
+<li><strong>Soft toss or short toss station:</strong> ten swings, focus on timing. Use a net.</li>
+<li><strong>Base-running station:</strong> start, first step, rounding first, listening to the coach. No sliding.</li>
+<li><strong>38-50: Mini-game.</strong> Two teams, four innings or twenty minutes, coach pitch or tee depending on league rules. Everyone bats.</li>
+<li><strong>50-60: Cool-down and close.</strong> Equipment check, water, one thing they did well.</li>
+</ul>
+<p>Safety notes: helmets on at the tee and in the cage, bats on the ground when not in use, no swinging near the base-running station, and a clear &quot;swing&quot; call. Rule questions: pitch count, tee vs. coach pitch, leading off, and sliding restrictions.</p>
+<h2>Editing the draft like a coach</h2>
+<p>The first draft is raw material. Run it through these questions before you print it.</p>
+<p><strong>Time check.</strong> Add up the minutes. Does the plan fit the actual practice window, including late arrivals and the walk to the field? Most volunteer practices lose five to ten minutes to logistics. Plan for it.</p>
+<p><strong>Rep check.</strong> For every drill, ask: how many touches does each player get? If the answer is &quot;two,&quot; redesign. Small groups, multiple balls, or shorter lines.</p>
+<p><strong>Space check.</strong> Walk the plan in your head. Where will the other group be while this group shoots? Are the cones far enough from the parking lot? Is the base-running station in the path of batting practice?</p>
+<p><strong>Age check.</strong> Are the instructions short enough? Is the activity playful enough? Are the physical demands appropriate? Young kids do not need wind sprints. They need movement, skill, and games.</p>
+<p><strong>Safety check.</strong> Does anything require contact, heading, diving, or equipment you do not have? Does the plan account for heat, hydration, and rest? Does it respect any known accommodations? Use the <a href="../templates/safety-checklist.html">no-overclaim safety checklist</a> before you run it.</p>
+<p><strong>Rule check.</strong> Does the plan assume a rule you have not verified? For example, can your league press? Is leading off allowed? Is heading permitted at this age? Check the handbook using <a href="04-verifying-league-rules.html">Verifying League Rules</a>. Do not let the AI answer from memory.</p>
+<p><strong>Fun check.</strong> Would you want to do this practice? If every block is a line drill, add a game. If every block is a game, add one short teaching moment. Balance is the goal.</p>
+<h2>Common failure modes</h2>
+<p><strong>The plan is too complex.</strong> AI tools love to add progressions. A volunteer practice with one main idea is easier to run and easier for kids to learn. Cut the plan until it fits on one card.</p>
+<p><strong>The plan assumes too much equipment.</strong> A drill with four goals and twelve balls is not usable if you have one goal and six balls. State your equipment and check the output against it.</p>
+<p><strong>The plan has too much standing.</strong> Lines, lectures, and waiting are the enemies. Count the number of players active at once. If it is less than half, change something.</p>
+<p><strong>The plan sneaks in unsafe contact.</strong> Some tools default to &quot;1v1 battles&quot; or &quot;shoulder-to-shoulder&quot; drills. For young kids or mixed groups, replace contact with shadow defense, tag, or spatial constraints.</p>
+<p><strong>The plan includes conditioning as punishment.</strong> Laps and suicides are not a good use of limited practice time, and they teach kids that movement is a penalty. Use games for fitness.</p>
+<p><strong>The plan invents a rule.</strong> A chatbot may confidently state a mercy rule, a pitch count, or a heading ban that is wrong for your league. Treat every rule statement as unverified until you find it in the handbook.</p>
+<p><strong>The plan ignores the weather.</strong> Heat, lightning, poor air quality, and cold change the plan. Have a backup indoor or shortened version. Check your league's weather policy.</p>
+<p><strong>The plan uses medical language.</strong> A drill description does not need to mention injuries or treatment. Keep medical language out of the practice plan and use <a href="03-injury-aware-language.html">Injury-Aware Language</a> for anything related to a player's health.</p>
+<h2>Privacy habits for practice planning</h2>
+<p>You do not need names, birth dates, addresses, or medical details to plan a practice. Use counts and general descriptions instead.</p>
+<ul>
+<li>&quot;Twelve players, mixed experience&quot; is enough.</li>
+<li>&quot;One player needs a low-impact option&quot; is enough.</li>
+<li>&quot;Two players are returning from minor injuries; avoid contact&quot; is enough.</li>
+<li>Do not paste a roster, a parent email thread, or a league medical form into a chat tool.</li>
+<li>If you use a tool that stores conversations, assume the conversation could be seen by someone else. Keep it generic.</li>
+<li>Turn off chat history if the tool allows it, and delete conversations you no longer need.</li>
+<li>Never paste a child's full name alongside health information.</li>
+</ul>
+<p>These habits are not about paranoia. They are about treating a child's information the way you would want another adult to treat your child's information.</p>
+<h2>Turning the plan into a printable card</h2>
+<p>Once the plan is edited, compress it onto one page. A clipboard card should have:</p>
+<ul>
+<li>Date, age group, and practice length.</li>
+<li>Equipment list.</li>
+<li>Time blocks with one line each.</li>
+<li>One coaching cue per block.</li>
+<li>Water breaks marked.</li>
+<li>A safety note at the top.</li>
+<li>A &quot;if we have extra time&quot; activity and a &quot;if we are running late&quot; cut.</li>
+</ul>
+<p>The <a href="../templates/practice-cards.html">printable practice cards</a> include formats for soccer, basketball, baseball, and a blank card. The <a href="06-printable-practice-cards.html">printable cards guide</a> explains how to print them and adapt them for your sport.</p>
+<h2>A 15-minute exercise</h2>
+<p>Try this once before your next practice. It will make the workflow stick.</p>
+<ol>
+<li>Write your facts in a note. Use the list in this guide.</li>
+<li>Paste the reusable prompt into an AI tool and fill in the facts.</li>
+<li>Read the output once without editing. Notice what is generic.</li>
+<li>Edit the plan using the six checks above.</li>
+<li>Compress it onto one card.</li>
+<li>Run the practice. At the end, write one sentence about what worked and one about what you would change.</li>
+<li>Save the edited plan. Next week, start from it instead of a blank page.</li>
+</ol>
+<p>After two or three cycles, you will have a small library of plans that fit your team. That library is more valuable than any single AI output.</p>
+<h2>Frequently asked questions</h2>
+<p><strong>Do I need a paid AI tool?</strong> No. A free general chat tool is enough for drafting. The important parts are your constraints and your editing.</p>
+<p><strong>Can I use AI on my phone at the field?</strong> Yes, but do not rely on a signal. Generate and print the plan before you leave. Keep a paper backup.</p>
+<p><strong>What if the AI gives me a drill I do not understand?</strong> Skip it. You should be able to explain and demonstrate the activity in one or two sentences. If you cannot, it is not the right drill for tonight.</p>
+<p><strong>What if the AI gives me a rule?</strong> Treat it as a question to verify, not an answer. Use the handbook.</p>
+<p><strong>Can I ask the AI to plan around an injury?</strong> You can ask for a low-impact option, but do not ask for medical advice or a diagnosis. Use <a href="03-injury-aware-language.html">Injury-Aware Language</a> and follow league and medical guidance.</p>
+<p><strong>How do I keep the plan from feeling robotic?</strong> Add your own voice. Use a game your kids love, a cue you actually say, and a closing question that fits your team. The AI provides structure; you provide the personality.</p>
+<p><strong>What if I have mixed ages?</strong> Plan two versions of the same activity: an easier version and a harder version. Keep the group together and adjust the constraint, not the whole plan.</p>
+<p><strong>What if I have very few players?</strong> Small-sided games work even with four players. Use smaller spaces and more repetitions. Ask the AI for &quot;small group&quot; options, then check that everyone is active.</p>
+<h2>The bottom line</h2>
+<p>AI can save you the blank-page tax. It can turn a pile of constraints into a time-blocked plan in seconds. It cannot tell you what your kids need, whether a drill is safe for your group, or what your league requires. Those are your jobs, and this manual gives you the habits to do them well.</p>
+<p>Plan simply. Keep everyone moving. Check the handbook. Bring water. Close with something kind. That is a good practice, with or without AI.</p>
+<button class="print-btn no-print" type="button" onclick="window.print()">Print this page</button>
+</main>
+<footer class="no-print">
+  <p>An educational manual by Asdale Dynamics, LLC. This is not medical advice. Always follow your league's handbook and emergency plan.</p>
+  <p><a href="../LICENSE">MIT License</a> | Copyright (c) 2026 Asdale Dynamics, LLC</p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Printable Practice Cards: How to Print, Cut, and Use Them | AI for Youth-Sports Coaches</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="site-header no-print">
+  <a class="brand" href="../index.html">AI for Youth-Sports Coaches</a>
+  <nav aria-label="Main navigation">
+    <a href="../index.html">Home</a>
+    <a href="../docs/index.html">Start here</a>
+    <a href="../docs/01-ai-drill-planning.html">Drill planning</a>
+    <a href="../docs/02-parent-messages-and-roster.html">Parent messages</a>
+    <a href="../docs/03-injury-aware-language.html">Injury language</a>
+    <a href="../docs/04-verifying-league-rules.html">Rules</a>
+    <a href="../templates/practice-cards.html">Practice cards</a>
+    <a href="../templates/safety-checklist.html">Safety checklist</a>
+  </nav>
+</header>
+<main>
+<h1>Printable Practice Cards: How to Print, Cut, and Use Them</h1>
+<p>A practice plan on your phone is better than no plan, but a card in your pocket is better on a windy field. The <a href="../templates/practice-cards.html">printable practice cards</a> are designed to be printed, folded, and carried. This short guide explains how to use them without overcomplicating your week.</p>
+<h2>What is on a card</h2>
+<p>Each card fits the same simple structure:</p>
+<ul>
+<li><strong>Header:</strong> date, age group, sport, practice length.</li>
+<li><strong>Equipment:</strong> what you need to bring.</li>
+<li><strong>Safety note:</strong> the one thing to watch today.</li>
+<li><strong>Time blocks:</strong> arrival, warm-up, main skill, game, close.</li>
+<li><strong>Coaching cue:</strong> one short sentence per block.</li>
+<li><strong>Water breaks:</strong> marked so you do not forget.</li>
+<li><strong>Flex slot:</strong> an extra activity if the group is fast, and a cut if you are late.</li>
+</ul>
+<p>The card is not a script. It is a map. You can change the plan at the field if the kids need something different.</p>
+<h2>Print at home or at the library</h2>
+<p>You do not need a special printer. A plain black-and-white printer is fine.</p>
+<ol>
+<li>Open the <a href="../templates/practice-cards.html">practice cards file</a>.</li>
+<li>If you are reading this on the web, open the HTML version in the <code>site/</code> folder after building the site, or paste the Markdown into a word processor.</li>
+<li>Choose portrait orientation and normal margins.</li>
+<li>Print one card per practice. If you want to reuse a card, print it once and write in pencil, or laminate it and use a dry-erase marker.</li>
+<li>Fold the page in half or clip it to a clipboard.</li>
+</ol>
+<p>If you do not have a printer, copy the structure onto a blank index card. The value is in the structure, not the paper.</p>
+<h2>Build the site and print from the browser</h2>
+<p>If you are using this project locally, build the static site and open the printable card page in a browser. The print stylesheet hides the navigation and footer so the card fits cleanly on the page.</p>
+<pre><code>node tools/build-site.mjs
+python3 -m http.server 8000 --directory site</code></pre>
+<p>Then open <code>http://localhost:8000/templates/practice-cards.html</code> and use your browser's print command. The page includes a print button that calls the browser's print dialog.</p>
+<h2>Adapting a card to your sport</h2>
+<p>The soccer card uses dribbling gates, 1v1, and a small-sided game. The basketball card uses passing and a half-court game. The baseball card uses stations and a mini-game. The blank card is for any sport.</p>
+<p>To adapt a card:</p>
+<ul>
+<li>Keep the five-block structure.</li>
+<li>Change the skill block to one main idea.</li>
+<li>Keep the game block small-sided.</li>
+<li>Count the number of players active at once.</li>
+<li>Add the equipment you actually have.</li>
+<li>Add one safety note specific to the sport.</li>
+<li>Add one rule to verify.</li>
+</ul>
+<p>For example, a flag football card might use a warm-up tag game, a route-running station, a flag-pulling drill, and a small-sided game. The safety note might be &quot;no blocking below the waist; flags on hips.&quot; The rule to verify might be &quot;age-group restrictions on contact and rushing the quarterback.&quot;</p>
+<h2>Writing a cue that works</h2>
+<p>A coaching cue is one short sentence that gives the player a clear picture. Good cues are concrete and positive.</p>
+<ul>
+<li>&quot;Point your toe at the target.&quot;</li>
+<li>&quot;Look at the ball until you make contact.&quot;</li>
+<li>&quot;Call the pass before you throw it.&quot;</li>
+<li>&quot;Keep your hips low and your eyes up.&quot;</li>
+<li>&quot;After you pass, move to space.&quot;</li>
+</ul>
+<p>Avoid cues that are vague or negative:</p>
+<ul>
+<li>&quot;Do it right.&quot;</li>
+<li>&quot;Don't mess up.&quot;</li>
+<li>&quot;Be better.&quot;</li>
+<li>&quot;Try harder.&quot;</li>
+</ul>
+<p>If you cannot explain the cue in one sentence, the drill may be too complex for the age group.</p>
+<h2>Using the card at the field</h2>
+<ul>
+<li>Pull the card out at the start and set the equipment.</li>
+<li>Point to the first block and go. Do not read the whole card to the kids.</li>
+<li>Check the time at each block. If you are behind, use the cut.</li>
+<li>If you are ahead, use the flex activity.</li>
+<li>Mark water breaks with a check.</li>
+<li>At the end, write one note: what worked, what to change.</li>
+<li>Keep the card in your bag for next week. A stack of cards becomes your personal coaching library.</li>
+</ul>
+<h2>Printing the safety checklist</h2>
+<p>The <a href="../templates/safety-checklist.html">no-overclaim safety checklist</a> is designed to print on one page. Keep a copy in your coaching bag and one in your car. Review it before practice and after an incident. The <a href="05-safety-checklist.html">checklist guide</a> explains how to use it.</p>
+<h2>Accessibility and readability</h2>
+<ul>
+<li>Use a font size large enough to read outdoors.</li>
+<li>Keep the card to one page.</li>
+<li>Use high contrast. Black text on white paper is best.</li>
+<li>Avoid relying on color alone. Label water breaks with words, not just a color.</li>
+<li>If you need a larger print, increase the font size before printing.</li>
+<li>Keep a digital copy as a backup, but do not depend on a phone battery.</li>
+</ul>
+<h2>A note on printing costs</h2>
+<p>You do not need to print a new card every practice. Print a blank template once, laminate it, and write with a dry-erase marker. Or print five cards at the start of the season and rotate them. The goal is a usable plan, not a perfect document.</p>
+<h2>The bottom line</h2>
+<p>A practice card turns a good plan into something you can actually run. Print it, keep it simple, and write one note after each practice. Over a season, those notes become the most useful coaching document you own.</p>
+<button class="print-btn no-print" type="button" onclick="window.print()">Print this page</button>
+</main>
+<footer class="no-print">
+  <p>An educational manual by Asdale Dynamics, LLC. This is not medical advice. Always follow your league's handbook and emergency plan.</p>
+  <p><a href="../LICENSE">MIT License</a> | Copyright (c) 2026 Asdale Dynamics, LLC</p>
+</footer>
+</body>
+</html>
